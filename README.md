@@ -132,3 +132,5 @@ This project uses several core Object-Oriented Programming concepts:
 
 
 This project is for educational purposes.
+
+Abel Mathews, Aliya Zuha 
